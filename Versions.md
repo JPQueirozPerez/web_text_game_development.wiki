@@ -3,8 +3,9 @@
 * Creation of GitHub repositories (Production & Development)
 
 # Version 0.1
-* Add turn system to combat
 * Add use of objects
+* Add experience points system
+* Add turn system to combat
 * Functional Front-End
 
 # Version 0.2
