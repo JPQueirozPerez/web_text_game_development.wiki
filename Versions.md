@@ -1,4 +1,4 @@
-# [Version 0.0[(https://github.com/JPQueirozPerez/web_text_game_development/commit/8b0310dd12b0065d588062b5a9fc9f938ebadef4)
+# [Version 0.0](https://github.com/JPQueirozPerez/web_text_game_development/commit/8b0310dd12b0065d588062b5a9fc9f938ebadef4)
 * Refactor of original project to Spring Boot using Object Collections
 * Creation of GitHub repositories (Production & Development)
 
