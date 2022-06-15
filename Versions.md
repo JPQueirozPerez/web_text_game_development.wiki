@@ -6,11 +6,11 @@
 * Add use of objects
 * Add experience points system
 * Add turn system to combat
-* Functional Front-End
+* Add first approach to SQL as repository
 
 # Version 0.2
 * Add different results to player election (see [Results](https://github.com/JPQueirozPerez/text_based_game/wiki/Mockup-V1#results))
-* Add first approach to SQL as repository
+* Functional Front-End
 
 # Version 0.3
 * Addition of new attributes (e.g. charisma) and features related to it
